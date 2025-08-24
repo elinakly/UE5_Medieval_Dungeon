@@ -1,0 +1,90 @@
+[
+	{
+		"file": "C:\\unreal\\Medieval Dungeon\\MedievalDungeon\\Source\\MedievalDungeon\\MedievalDungeon.Build.cs",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.35.32215\\bin\\HostX64\\x64\\cl.exe",
+			"@C:\\unreal\\Medieval Dungeon\\MedievalDungeon\\.vscode\\compileCommands_Default\\MedievalDungeon.255.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.1\\Engine\\Source"
+	},
+	{
+		"file": "C:\\unreal\\Medieval Dungeon\\MedievalDungeon\\Source\\MedievalDungeon\\MedievalDungeon.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.35.32215\\bin\\HostX64\\x64\\cl.exe",
+			"@C:\\unreal\\Medieval Dungeon\\MedievalDungeon\\.vscode\\compileCommands_Default\\MedievalDungeon.255.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.1\\Engine\\Source"
+	},
+	{
+		"file": "C:\\unreal\\Medieval Dungeon\\MedievalDungeon\\Source\\MedievalDungeon\\MedievalDungeon.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.35.32215\\bin\\HostX64\\x64\\cl.exe",
+			"@C:\\unreal\\Medieval Dungeon\\MedievalDungeon\\.vscode\\compileCommands_Default\\MedievalDungeon.255.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.1\\Engine\\Source"
+	},
+	{
+		"file": "C:\\unreal\\Medieval Dungeon\\MedievalDungeon\\Source\\MedievalDungeon\\Private\\Crypt_Wall_Mover.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.35.32215\\bin\\HostX64\\x64\\cl.exe",
+			"@C:\\unreal\\Medieval Dungeon\\MedievalDungeon\\.vscode\\compileCommands_Default\\MedievalDungeon.255.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.1\\Engine\\Source"
+	},
+	{
+		"file": "C:\\unreal\\Medieval Dungeon\\MedievalDungeon\\Source\\MedievalDungeon\\Private\\DoorWay2.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.35.32215\\bin\\HostX64\\x64\\cl.exe",
+			"@C:\\unreal\\Medieval Dungeon\\MedievalDungeon\\.vscode\\compileCommands_Default\\MedievalDungeon.255.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.1\\Engine\\Source"
+	},
+	{
+		"file": "C:\\unreal\\Medieval Dungeon\\MedievalDungeon\\Source\\MedievalDungeon\\Private\\Grabber.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.35.32215\\bin\\HostX64\\x64\\cl.exe",
+			"@C:\\unreal\\Medieval Dungeon\\MedievalDungeon\\.vscode\\compileCommands_Default\\MedievalDungeon.255.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.1\\Engine\\Source"
+	},
+	{
+		"file": "C:\\unreal\\Medieval Dungeon\\MedievalDungeon\\Source\\MedievalDungeon\\Private\\TriggerComponentComponent.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.35.32215\\bin\\HostX64\\x64\\cl.exe",
+			"@C:\\unreal\\Medieval Dungeon\\MedievalDungeon\\.vscode\\compileCommands_Default\\MedievalDungeon.255.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.1\\Engine\\Source"
+	},
+	{
+		"file": "C:\\unreal\\Medieval Dungeon\\MedievalDungeon\\Source\\MedievalDungeon\\Public\\Crypt_Wall_Mover.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.35.32215\\bin\\HostX64\\x64\\cl.exe",
+			"@C:\\unreal\\Medieval Dungeon\\MedievalDungeon\\.vscode\\compileCommands_Default\\MedievalDungeon.255.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.1\\Engine\\Source"
+	},
+	{
+		"file": "C:\\unreal\\Medieval Dungeon\\MedievalDungeon\\Source\\MedievalDungeon\\Public\\DoorWay2.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.35.32215\\bin\\HostX64\\x64\\cl.exe",
+			"@C:\\unreal\\Medieval Dungeon\\MedievalDungeon\\.vscode\\compileCommands_Default\\MedievalDungeon.255.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.1\\Engine\\Source"
+	},
+	{
+		"file": "C:\\unreal\\Medieval Dungeon\\MedievalDungeon\\Source\\MedievalDungeon\\Public\\Grabber.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.35.32215\\bin\\HostX64\\x64\\cl.exe",
+			"@C:\\unreal\\Medieval Dungeon\\MedievalDungeon\\.vscode\\compileCommands_Default\\MedievalDungeon.255.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.1\\Engine\\Source"
+	},
+	{
+		"file": "C:\\unreal\\Medieval Dungeon\\MedievalDungeon\\Source\\MedievalDungeon\\Public\\TriggerComponentComponent.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.35.32215\\bin\\HostX64\\x64\\cl.exe",
+			"@C:\\unreal\\Medieval Dungeon\\MedievalDungeon\\.vscode\\compileCommands_Default\\MedievalDungeon.255.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.1\\Engine\\Source"
+	}
+]
